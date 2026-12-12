@@ -114,6 +114,8 @@ To build the extension, run either:
 
 The [`bun wxt submit init` command](https://wxt.dev/get-started/publishing.html#automation) will walk you through each of the tokens that needs to be added for publishing to each store.
 
-## 💝 Thanks to
+## License
 
-- [42willow](https://github.com/42willow)
+Copyright (c) 2026 42willow
+
+Schooltape is licensed under the [GNU General Public License v3.0](LICENSE.md).
